@@ -1,4 +1,4 @@
-### Commands to configure PAT with explanation so you can do it in future!
+### Commands to configure PAT 
 Configure Router Interfaces
 
 On Router 1: FE 0/0 192.168.0.1/24 and Serial 0/0/0 30.0.0.1/8
