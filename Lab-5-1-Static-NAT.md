@@ -42,7 +42,7 @@ On Router 0:
 R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2
 
 
-###     commands for static NAT with example
+###     Commands for static NAT with example
 2. Create the Static Rule:
 
 R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
