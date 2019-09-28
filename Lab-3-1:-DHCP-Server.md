@@ -2,7 +2,7 @@
 ###     Setting DHCP Pools
 
 **Example from lab
-* Create a Pool for each of your FacStaff, Student, Lab1, and Lab2 VLANs
+Create a Pool for each of your FacStaff, Student, Lab1, and Lab2 VLANs
 *     Default gateway is the router address for that VLAN (e.g. FacStaff, Student...)
 *     Leave DNS at 0.0.0.0
 *     Start IP address -the first IP that you want to assign (I suggest starting at 20,50, or 100)
@@ -11,7 +11,7 @@
 *     TFTP leave at 0.0.0.0
 
 **Working with serverPool**
-* Change the Start Address of serverPool to 100 in the last octet
+Change the Start Address of serverPool to 100 in the last octet
 *     serverPool is the Default Pool and cannot be removed.
 *     You will use this pool for VLAN 1 Management
 * Assign IP helper addresses to VLANs
