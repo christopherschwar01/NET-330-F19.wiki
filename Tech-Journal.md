@@ -1,1 +1,1 @@
-NET-330 Tech Journal Chris Schwartz
+Tech Journal 
