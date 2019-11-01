@@ -1,14 +1,17 @@
 
-### Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
+### Router/switch navigation commands 
 
 
+###  VLAN configuration 
 - Basic interface configure for vlans
-- Look on side of window to tell what mode is active
 
-###     Commands to create VLANS on switch
- *  (config)ip routing (turns on routing on multilayer switches)
- *  (config)interface vlan 100 (brings you into vlan interface config mode)
- *  (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+`(config)ip routing (turns on routing on multilayer switches)`
+
+`(config)interface vlan 100 (brings you into vlan interface config mode)`
+
+`(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)`
+
+- Look on side of window to tell what mode is active
  * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
 ###     Setting access and trunk ports on switch
